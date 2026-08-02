@@ -1,0 +1,23 @@
+# Everything except the three fix scripts and the README.
+# The diagnostics below were used to find the bug; they are not needed to fix it.
+
+devialet.py
+discover.py
+sources.py
+force-optical.py
+poll.py
+stream-watch.sh
+
+# Investigation artifacts
+FINDINGS.md
+CAPTURE.md
+evidence-*.json
+*.csv
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
